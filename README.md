@@ -140,13 +140,11 @@ No public notifications. RW_GET and RW_REPORT are internal socket messages.
 
 Run `npm test` inside the module folder. Offline tests cover station filtering, hourly changes, warning priority, missing data, feed failures and invalid settings.
 
-## Support
+## Support Development
 
-If you find this module useful, please consider buying me a coffee to support its continued development.
+If you find this module useful and would like to support its continued development, you can buy me a coffee.
 
-All my MagicMirror modules are developed and maintained in my spare time.
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/touaregwarrior)
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/touaregwarrior)
 
 ## License
 
