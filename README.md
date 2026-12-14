@@ -1,10 +1,10 @@
 # MMM-RiverWatch
 
-A [MagicMirror²](https://magicmirror.builders/) module by TouaregWarrior showing nearby river levels and flood warnings in England.
+A [MagicMirrorÂ²](https://magicmirror.builders/) module by TouaregWarrior showing nearby river levels and flood warnings in England.
 
 ## Example
 
-![MMM-SpaceLaunch screenshot](MMM-SpaceLaunch.png)
+![screenshot](MMM-RiverWatch.png)
 
 Doncaster layout with illustrative readings and alert status.
 
@@ -17,7 +17,7 @@ Doncaster layout with illustrative readings and alert status.
 
 ## Requirements
 
-MagicMirror² on a system with Node.js 18 or newer (follow your MagicMirror release’s minimum version). Internet access to environment.data.gov.uk is required. No API key or additional npm packages needed.
+MagicMirrorÂ² on a system with Node.js 18 or newer (follow your MagicMirror releaseâ€™s minimum version). Internet access to environment.data.gov.uk is required. No API key or additional npm packages needed.
 
 ## Installation
 
@@ -110,23 +110,23 @@ The radius is in kilometres and applies to both gauges and flood warnings. If no
 | --- | --- | --- |
 | position | Required | MagicMirror region outside config. |
 | header | River Watch | Title outside config. Set this to enable the header in MagicMirror. |
-| latitude | 53.5228 | Search centre in decimal degrees, −90 to 90. |
-| longitude | -1.1285 | Decimal degrees, −180 to 180. West is negative. |
-| radius | 15 | Search radius in km, 1–100. |
+| latitude | 53.5228 | Search centre in decimal degrees, âˆ’90 to 90. |
+| longitude | -1.1285 | Decimal degrees, âˆ’180 to 180. West is negative. |
+| radius | 15 | Search radius in km, 1â€“100. |
 | maxStations | 4 | Maximum gauges, integer from 1 to 10. |
 | riverNames | [] | Exact EA names, case sensitive. Empty includes all eligible rivers. |
 | includeCanalsAndDrains | false | Allow names containing the word Canal or Drain. |
-| updateInterval | 900000 | Milliseconds between checks, limited to 300000–3600000. |
+| updateInterval | 900000 | Milliseconds between checks, limited to 300000â€“3600000. |
 | width | "350px" | CSS width. |
 | showColumnHeaders | true | Display column labels. |
 | showUpdateTime | true | Append check time in brackets to the header. |
-| showReadingTime | false | Show each gauge’s reading time beside its name. The header time and stale indicators work independently. |
+| showReadingTime | false | Show each gaugeâ€™s reading time beside its name. The header time and stale indicators work independently. |
 | showTypicalRange | true | Display Below, Typical or Above under each fresh level. Unknown means the range is unavailable. |
 | useColors | true | Highlight changes and warnings. |
 
 Station ranges are cached for 24 hours. Both endpoints count as typical. These labels describe historical levels, not flood risk. Hover over the level for the range or a shortened name for the full station name. A green footer means the latest successful check returned no active warnings or alerts.
 
-Times use the mirror’s local clock. Levels are metres relative to each gauge’s reference point. They do not show water depth. Change compares the newest reading with one 60–75 minutes earlier. A dash means there is no suitable comparison. Readings at least three hours old show Stale. A failed check can still update the header time.
+Times use the mirrorâ€™s local clock. Levels are metres relative to each gaugeâ€™s reference point. They do not show water depth. Change compares the newest reading with one 60â€“75 minutes earlier. A dash means there is no suitable comparison. Readings at least three hours old show Stale. A failed check can still update the header time.
 
 Warnings cover the whole search area independently of river filters. The API may approximate this area with a bounding box. Data can be delayed or incomplete. For safety decisions use the [official flood service](https://check-for-flooding.service.gov.uk/).
 
@@ -140,11 +140,13 @@ No public notifications. RW_GET and RW_REPORT are internal socket messages.
 
 Run `npm test` inside the module folder. Offline tests cover station filtering, hourly changes, warning priority, missing data, feed failures and invalid settings.
 
-## Support Development
+## Support
 
-If you find this module useful and would like to support its continued development, you can buy me a coffee.
+If you find this module useful, please consider buying me a coffee to support its continued development.
 
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/touaregwarrior)
+All my MagicMirror modules are developed and maintained in my spare time.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/touaregwarrior)
 
 ## License
 
