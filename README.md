@@ -4,7 +4,7 @@ A [MagicMirror²](https://magicmirror.builders/) module by TouaregWarrior showin
 
 ## Example
 
-![MMM-RiverWatch](MMM-RiverWatch.png)
+![MMM-SpaceLaunch screenshot](MMM-SpaceLaunch.png)
 
 Doncaster layout with illustrative readings and alert status.
 
