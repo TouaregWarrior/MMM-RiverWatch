@@ -1,0 +1,29 @@
+{
+  "name": "mmm-riverwatch",
+  "version": "1.0.1",
+  "author": "TouaregWarrior",
+  "description": "Displays local river levels, hourly trends and flood warnings across England on MagicMirror² using Environment Agency data.",
+  "license": "MIT",
+  "keywords": [
+    "river-levels",
+    "flood-warnings",
+    "water-level",
+    "environment-agency",
+    "england"
+  ],
+  "homepage": "https://github.com/TouaregWarrior/MMM-RiverWatch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-RiverWatch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TouaregWarrior/MMM-RiverWatch/issues"
+  },
+  "main": "MMM-RiverWatch.js",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
