@@ -74,7 +74,7 @@ config: {
   latitude: 53.5228,
   longitude: -1.1285,
   radius: 15
-}
+},
 ```
 
 The radius is in kilometres and applies to both gauges and flood warnings. If no gauges appear, try increasing it. Leave `riverNames` empty or omit it to include all eligible rivers nearby.
@@ -101,7 +101,7 @@ The radius is in kilometres and applies to both gauges and flood warnings. If no
     showTypicalRange: true,
     useColors: true
   }
-}
+},
 ```
 
 ## Configuration Options
