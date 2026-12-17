@@ -48,14 +48,12 @@ Restart MagicMirror. If your PM2 process is named MagicMirror, use `pm2 restart 
 Add this entry to the existing modules array in config/config.js.
 
 ```js
-modules: [
   {
     module: "MMM-RiverWatch",
     position: "top_right",
     header: "River Watch",
     config: {}
-  }
-]
+  },
 ```
 
 ### Finding your coordinates
