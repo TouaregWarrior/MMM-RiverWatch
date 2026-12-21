@@ -1,6 +1,7 @@
 {
   "name": "mmm-riverwatch",
   "version": "1.0.1",
+  "type": "commonjs",
   "author": "TouaregWarrior",
   "description": "Displays local river levels, hourly trends and flood warnings across England on MagicMirror² using Environment Agency data.",
   "license": "MIT",
