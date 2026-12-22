@@ -1,0 +1,89 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MMM-RiverWatch",
+  "description": "Options inside the MagicMirror² module config object.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "latitude": {
+      "type": "number",
+      "default": 53.5228,
+      "description": "Search centre latitude in decimal degrees.",
+      "minimum": -90,
+      "maximum": 90
+    },
+    "longitude": {
+      "type": "number",
+      "default": -1.1285,
+      "description": "Search centre longitude in decimal degrees. Use negative values west of Greenwich.",
+      "minimum": -180,
+      "maximum": 180
+    },
+    "radius": {
+      "type": "number",
+      "default": 15,
+      "description": "Search radius in kilometres for gauges and flood warnings.",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "maxStations": {
+      "type": "integer",
+      "default": 4,
+      "description": "Maximum number of nearby gauges to display.",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "riverNames": {
+      "type": "array",
+      "default": [],
+      "description": "Exact Environment Agency river names, case sensitive. Leave empty for all eligible rivers. This filter does not affect warnings.",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "includeCanalsAndDrains": {
+      "type": "boolean",
+      "default": false,
+      "description": "Include waterways with Canal or Drain in their name."
+    },
+    "updateInterval": {
+      "type": "number",
+      "default": 900000,
+      "description": "Time between checks in milliseconds, from 5 to 60 minutes.",
+      "minimum": 300000,
+      "maximum": 3600000
+    },
+    "width": {
+      "type": "string",
+      "default": "350px",
+      "description": "Panel width as a CSS value, such as 350px or 100%.",
+      "pattern": "\\S"
+    },
+    "showColumnHeaders": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show labels above the station rows."
+    },
+    "showUpdateTime": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show the last check time in the module header."
+    },
+    "showReadingTime": {
+      "type": "boolean",
+      "default": false,
+      "description": "Show the reading time beside each station name."
+    },
+    "useColors": {
+      "type": "boolean",
+      "default": true,
+      "description": "Use colours for trends, ranges and flood status."
+    },
+    "showTypicalRange": {
+      "type": "boolean",
+      "default": true,
+      "description": "Compare fresh readings with the typical range for each gauge."
+    }
+  }
+}
